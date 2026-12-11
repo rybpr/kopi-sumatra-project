@@ -1,0 +1,22 @@
+# Dependensi, dipulihkan dengan npm install
+node_modules/
+
+# Node portable untuk distribusi zip, 95 MB, tidak untuk repositori
+node.exe
+
+# Database dibuat otomatis saat pertama dijalankan
+kopi.db
+kopi.db-journal
+kopi.db-wal
+
+# Berkas sementara
+*.log
+*.err
+dev/__pycache__/
+__pycache__/
+
+# Editor dan sistem
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store

@@ -1,0 +1,19 @@
+{
+  "name": "kopi-masgart-ecrm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "e-CRM Kopi Masgart Jaya - proyek Customer Relationship Management",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  },
+  "dependencies": {
+    "ejs": "^7.0.2",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0"
+  }
+}

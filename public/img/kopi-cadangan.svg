@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Ilustrasi kopi">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6E9D8"/>
+      <stop offset="100%" stop-color="#DCC4A6"/>
+    </linearGradient>
+    <pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+      <line x1="0" y1="0" x2="0" y2="22" stroke="#6B4A32" stroke-width="2" opacity="0.05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="url(#l)"/>
+  <rect width="800" height="500" fill="url(#g)"/>
+  <circle cx="640" cy="120" r="150" fill="#6B4A32" opacity="0.05"/>
+  <g transform="translate(400 250) rotate(-6)" opacity="1.0"><ellipse rx="69.1" ry="96" fill="#6B4A32"/><path d="M0,82.6 C 25.0,40.3 25.0,-40.3 0,-82.6" stroke="#F6E9D8" stroke-width="9.6" fill="none" stroke-linecap="round" opacity="0.85"/></g>
+  <rect x="28" y="28" rx="7" width="92" height="30" fill="#6B4A32" opacity="0.9"/>
+  <text x="74" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600"
+        fill="#FBF5EC" text-anchor="middle" letter-spacing="1.2">KOPI</text>
+</svg>

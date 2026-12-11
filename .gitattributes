@@ -1,0 +1,9 @@
+# Akhir baris yang konsisten antar sistem operasi
+* text=auto
+
+# Skrip Windows harus CRLF supaya cmd.exe dan PowerShell membacanya benar
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Berkas gambar SVG dibiarkan apa adanya
+*.svg text eol=lf

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" width="900" height="620" aria-hidden="true">
+  <g opacity="0.5">
+    <g transform="translate(150 180) rotate(-22)" opacity="0.55"><ellipse rx="44.6" ry="62" fill="#6B4A32"/><path d="M0,53.3 C 16.1,26.0 16.1,-26.0 0,-53.3" stroke="#F6E9D8" stroke-width="6.2" fill="none" stroke-linecap="round" opacity="0.85"/></g>
+    <g transform="translate(250 430) rotate(14)" opacity="0.45"><ellipse rx="31.7" ry="44" fill="#6B4A32"/><path d="M0,37.8 C 11.4,18.5 11.4,-18.5 0,-37.8" stroke="#F6E9D8" stroke-width="4.4" fill="none" stroke-linecap="round" opacity="0.85"/></g>
+    <g transform="translate(760 150) rotate(28)" opacity="0.4"><ellipse rx="37.4" ry="52" fill="#6B4A32"/><path d="M0,44.7 C 13.5,21.8 13.5,-21.8 0,-44.7" stroke="#F6E9D8" stroke-width="5.2" fill="none" stroke-linecap="round" opacity="0.85"/></g>
+  </g>
+  <!-- karung kopi sederhana -->
+  <g transform="translate(470 300) rotate(-8)" opacity="0.35">
+    <path d="M-96,-150 C -70,-168 70,-168 96,-150 C 112,-60 118,60 104,140
+             C 60,158 -60,158 -104,140 C -118,60 -112,-60 -96,-150 Z"
+          fill="#6B4A32" opacity="0.55"/>
+    <path d="M-96,-150 C -70,-168 70,-168 96,-150" stroke="#F6E9D8" stroke-width="6"
+          fill="none" opacity="0.6"/>
+    <text x="0" y="10" font-family="Segoe UI, Arial, sans-serif" font-size="30"
+          font-weight="700" fill="#F6E9D8" text-anchor="middle" opacity="0.85">KOPI</text>
+  </g>
+</svg>
